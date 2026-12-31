@@ -54,6 +54,7 @@ export LLM_MODEL="qwen-plus"
 
 ## 关联开源底座
 
+- ModelScope 创空间在线演示：[modelscope.cn/studios/gongbaojiding12/stock_rsi_agent](https://modelscope.cn/studios/gongbaojiding12/stock_rsi_agent)
 - 同作者纯 MoonBit 零依赖技术分析与流式指标库：[gongbaojiding-1123/moon_ta](https://github.com/gongbaojiding-1123/moon_ta)
 - ModelScope 个人主页：[modelscope.cn/profile/gongbaojiding12](https://modelscope.cn/profile/gongbaojiding12)
 
