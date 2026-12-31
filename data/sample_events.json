@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2025-12-23",
+    "category": "earnings",
+    "title": "季度业绩预告超预期，归母净利润同比稳增",
+    "sentiment": 0.65,
+    "impact": 0.72,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-01-20",
+    "category": "policy",
+    "title": "行业稳增长政策落地，绿色能源支持力度加大",
+    "sentiment": 0.55,
+    "impact": 0.65,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-02-13",
+    "category": "macro",
+    "title": "市场流动性边际偏紧，风险偏好短期承压",
+    "sentiment": -0.48,
+    "impact": 0.6,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-03-19",
+    "category": "sector",
+    "title": "板块龙头出现资金流出，高位题材股波动加剧",
+    "sentiment": -0.58,
+    "impact": 0.68,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-04-15",
+    "category": "earnings",
+    "title": "主营业务毛利率小幅回升，现金流维持稳健",
+    "sentiment": 0.42,
+    "impact": 0.52,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-05-14",
+    "category": "policy",
+    "title": "监管提示警惕非理性炒作，强化信息披露",
+    "sentiment": -0.4,
+    "impact": 0.55,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-06-09",
+    "category": "macro",
+    "title": "降准预期升温，中盘蓝筹迎来估值修复窗口",
+    "sentiment": 0.5,
+    "impact": 0.62,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-07-06",
+    "category": "sector",
+    "title": "电力与公用事业需求淡季不淡，机构上调评级",
+    "sentiment": 0.46,
+    "impact": 0.58,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-07-30",
+    "category": "earnings",
+    "title": "季度业绩预告超预期，归母净利润同比稳增",
+    "sentiment": 0.65,
+    "impact": 0.72,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-08-25",
+    "category": "policy",
+    "title": "行业稳增长政策落地，绿色能源支持力度加大",
+    "sentiment": 0.55,
+    "impact": 0.65,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-09-18",
+    "category": "macro",
+    "title": "市场流动性边际偏紧，风险偏好短期承压",
+    "sentiment": -0.48,
+    "impact": 0.6,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-10-22",
+    "category": "sector",
+    "title": "板块龙头出现资金流出，高位题材股波动加剧",
+    "sentiment": -0.58,
+    "impact": 0.68,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-11-17",
+    "category": "earnings",
+    "title": "主营业务毛利率小幅回升，现金流维持稳健",
+    "sentiment": 0.42,
+    "impact": 0.52,
+    "source": "demo_open_world_feed"
+  },
+  {
+    "date": "2026-12-11",
+    "category": "policy",
+    "title": "监管提示警惕非理性炒作，强化信息披露",
+    "sentiment": -0.4,
+    "impact": 0.55,
+    "source": "demo_open_world_feed"
+  }
+]
